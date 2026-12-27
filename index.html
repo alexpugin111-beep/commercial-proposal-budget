@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Автоматизация бюджетирования · Коммерческое предложение</title>
+<style>
+  :root{color-scheme:light;--ink:#17281f;--muted:#506058;--forest:#15392b;--lime:#d7ed9c;--paper:#f4f6ee;--line:#dbe3d8;--white:#fff;--loss:#a04430}
+  *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}a{color:inherit}button,input,textarea{font:inherit}button{cursor:pointer}h1,h2,h3,p{margin:0}h1,h2{line-height:1.06;letter-spacing:-.045em}h1{font-size:clamp(2.5rem,6vw,5.2rem);max-width:850px}h2{font-size:clamp(1.95rem,4vw,3.25rem)}h3{font-size:1.15rem;line-height:1.25}strong{font-weight:760}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}.hero{background:#112e23;color:#f8fbf2;padding:24px 0 72px}.top{display:flex;justify-content:space-between;align-items:center;gap:20px;border-bottom:1px solid #426052;padding-bottom:19px}.top nav{display:flex;gap:24px;flex-wrap:wrap}.top a{text-decoration:none}.top a:hover{text-decoration:underline}.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 260px;align-items:end;gap:40px;padding-top:62px}.tag{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:760}.hero .tag{color:var(--lime);margin-bottom:16px}.hero-copy{max-width:690px;margin-top:22px;color:#d9e6db;font-size:1.15rem}.hero-note{border-top:1px solid #668475;padding-top:15px;color:#d9e6db}.hero-note strong{display:block;color:var(--lime);font-size:1.2rem;margin-bottom:6px}.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:9px 17px;border:1px solid transparent;border-radius:9px;background:var(--forest);color:white;font-weight:700;text-decoration:none}.btn:hover{filter:brightness(1.12)}.btn.primary{background:var(--lime);color:#17281f}.btn.outline{background:transparent;color:inherit;border-color:currentColor}.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #a38022;outline-offset:3px}main{padding:55px 0 32px}.section-intro{max-width:760px;margin-top:12px;color:var(--muted)}.scenario{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:24px 0 14px}.scenario button{border:1px solid #aabaae;color:var(--forest);background:transparent;border-radius:20px;padding:5px 13px;font-size:.88rem}.scenario button[aria-pressed=true]{background:var(--forest);border-color:var(--forest);color:white}.panel{border:1px solid var(--line);border-radius:16px;background:var(--white);padding:25px;min-width:0}.calc{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0, 1.15fr);gap:14px;align-items:start}.inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px;margin-top:18px}.field{display:flex;flex-direction:column;gap:5px;font-size:.88rem;font-weight:680}.field input{width:100%;margin-top:auto;padding:8px 9px;border:1px solid #aabaae;border-radius:8px;background:#fff;color:var(--ink);font-variant-numeric:tabular-nums}.field input[aria-invalid=true]{border:2px solid var(--loss)}.small{font-size:.87rem;color:var(--muted)}.input-note{margin-top:14px}.error{color:var(--loss);margin-top:10px}.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:14px}.metric{padding:13px;border-radius:10px;background:#edf2e8;min-width:0}.metric:first-child{background:#e2efcb}.metric span{display:block;color:var(--muted);font-size:.79rem}.metric strong{display:block;margin-top:4px;font-size:clamp(1.05rem,2.2vw,1.62rem);line-height:1.17;letter-spacing:-.04em;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.chart-title{margin:20px 0 8px;font-size:.88rem;font-weight:700}.chart{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.chart-item{text-align:center;font-size:.72rem;color:var(--muted);min-width:0}.plot{height:75px;position:relative;background:#f4f6f1;border-radius:4px}.plot::after{content:"";position:absolute;inset-inline:0;top:var(--zero);border-top:1px solid #8e9f92}.bar{width:42%;max-width:32px;position:absolute;left:50%;translate:-50% 0;background:#477e5a;border-radius:3px;height:var(--height);top:var(--top)}.bar.negative{background:#ad624b}.amount{display:block;font-weight:700;color:var(--ink);overflow-wrap:anywhere}.chart-label{display:block;margin-top:4px}.breakdown{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:12px}.method{margin-top:14px}.method summary{font-weight:700;cursor:pointer}.method ul{padding-left:20px;margin-bottom:0}.method p{margin-top:8px}.pilot{margin-top:53px;padding:34px;background:#e8efe0;border-radius:18px}.pilot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}.step{background:#fff;border-radius:12px;padding:17px}.step .tag{color:var(--muted);margin-bottom:9px}.step p:last-child{margin-top:7px}.pilot-terms{margin-top:20px;max-width:820px}.pilot-terms p+p{margin-top:8px}.decision{margin-top:18px;padding:22px;border:1px solid var(--line);border-radius:14px;background:white}.decision label{display:block;font-weight:750;margin-bottom:8px}.decision textarea{display:block;width:100%;min-height:135px;resize:vertical;border:1px solid #aabaae;border-radius:8px;padding:10px;background:#fafcf8;color:var(--ink)}.decision .actions{margin-top:10px;align-items:center}.footer{padding:0 0 28px}[hidden]{display:none!important}
+  @media(max-width:820px){.hero-grid{grid-template-columns:1fr;gap:25px;padding-top:44px}.hero-note{max-width:440px}.calc{grid-template-columns:1fr}.step{padding:13px}}
+  @media(max-width:520px){.wrap{width:calc(100% - 28px)}.top{align-items:flex-start;flex-direction:column;gap:6px}.top nav{gap:16px}.hero{padding-bottom:36px}main{padding-top:32px}.panel,.pilot{padding:16px}.pilot-grid{grid-template-columns:1fr}.metric{padding:9px}.amount{font-size:.66rem}}
+  .field-group{display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:5px;min-width:0}.field-help summary{width:fit-content;cursor:pointer;color:var(--forest);font-weight:700}.field-help p{margin-top:6px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="top"><strong>Коммерческое предложение</strong><nav aria-label="Разделы"><a href="#calculator">Калькулятор</a><a href="#pilot">План пилота</a></nav></div>
+    <div class="hero-grid">
+      <div>
+        <p class="tag">Для финансового директора</p>
+        <h1>Автоматизация бюджетирования</h1>
+        <p class="hero-copy">Собирайте бюджеты в единых формах, согласовывайте версии и формируйте план‑факт без ручной сводки файлов.</p>
+        <div class="actions"><a class="btn primary" href="#calculator">Рассчитать эффект</a><a class="btn outline" href="#decision">Согласовать пилот</a></div>
+      </div>
+      <p class="hero-note"><strong>Пилот за 4 недели</strong>Проверим на одном подразделении и одном бюджетном цикле, сколько времени можно высвободить.</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section id="calculator" aria-labelledby="calc-title">
+    <h2 id="calc-title">Экономия и окупаемость</h2>
+    <p class="section-intro">Все цифры условные. Выберите сценарий или введите свои данные, чтобы оценить эффект после запуска.</p>
+    <div class="scenario" role="group" aria-label="Сценарии">
+      <button type="button" data-scenario="careful" aria-pressed="false">Консервативный</button>
+      <button type="button" data-scenario="base" aria-pressed="true">Базовый</button>
+      <button type="button" data-scenario="high" aria-pressed="false">Оптимистичный</button>
+    </div>
+    <div class="calc">
+      <div class="panel">
+        <h3>Исходные данные</h3>
+        <div class="inputs" id="inputs">
+          <div class="field-group">
+            <label class="field">Трудозатраты сейчас, ч/мес.<input id="hours" type="number" min="0" max="1000000" step="any" value="420" aria-describedby="hours-help-title" required></label>
+            <details class="field-help small">
+              <summary id="hours-help-title">Как посчитать часы?</summary>
+              <p>Возьмите данные учёта времени или оценки участников. Сложите часы на сбор, проверку, согласование, сводку и план‑факт. Если замеряли за квартал, разделите сумму на три.</p>
+            </details>
+          </div>
+          <div class="field-group">
+            <label class="field">Сокращение трудозатрат, %<input id="reduction" type="number" min="0" max="100" step="any" value="45" aria-describedby="reduction-help-title" required></label>
+            <details class="field-help small">
+              <summary id="reduction-help-title">Откуда взять процент?</summary>
+              <p>Сравните часы до и после пилота на одинаковом объёме работ. Если было 100 часов, а стало 70, сокращение составило 30%. До пилота используйте сценарную оценку.</p>
+            </details>
+          </div>
+          <div class="field-group">
+            <label class="field">Стоимость часа команды, ₽<input id="rate" type="number" min="0" max="10000000" step="any" value="1800" aria-describedby="rate-help-title" required></label>
+            <details class="field-help small">
+              <summary id="rate-help-title">Как оценить стоимость часа?</summary>
+              <p>Возьмите зарплату с начислениями работодателя за месяц и разделите на рабочие часы. Если ставки различаются, усредните их с учётом часов каждого участника в бюджетировании.</p>
+            </details>
+          </div>
+          <div class="field-group">
+            <label class="field">Подписка и поддержка, ₽/мес.<input id="subscription" type="number" min="0" max="1000000000" step="any" value="85000" aria-describedby="subscription-help-title" required></label>
+            <details class="field-help small">
+              <summary id="subscription-help-title">Что включить в подписку?</summary>
+              <p>Возьмите из предложения поставщика регулярные платежи после запуска за лицензии, поддержку и хостинг, если он оплачивается отдельно. Годовой тариф разделите на 12.</p>
+            </details>
+          </div>
+          <div class="field-group">
+            <label class="field">Пилот, ₽<input id="pilotCost" type="number" min="0" max="1000000000" step="any" value="250000" aria-describedby="pilot-help-title" required></label>
+            <details class="field-help small">
+              <summary id="pilot-help-title">Что входит в пилот?</summary>
+              <p>Возьмите разовую сумму из сметы пилота. Включите настройку форм, загрузку данных и сопровождение пробного цикла, если эти работы оплачиваются в рамках пилота.</p>
+            </details>
+          </div>
+          <div class="field-group">
+            <label class="field">Внедрение после пилота, ₽<input id="deployment" type="number" min="0" max="1000000000" step="any" value="1400000" aria-describedby="deployment-help-title" required></label>
+            <details class="field-help small">
+              <summary id="deployment-help-title">Что входит во внедрение?</summary>
+              <p>Это разовые расходы на рабочий запуск после успешного пилота. Сюда могут входить подключение остальных подразделений, настройка форм и согласований, интеграция с учётной системой и обучение сотрудников.</p>
+              <p>Пилот оплачивается отдельно и покрывает проверку процесса на одном подразделении. Подписка и поддержка оплачиваются ежемесячно за пользование системой после запуска. Поэтому в расчёте окупаемости пилот и внедрение учитываются один раз, а подписка уменьшает эффект каждого месяца.</p>
+            </details>
+          </div>
+        </div>
+        <p class="small input-note">Часы укажите в среднем за месяц по всем участникам. В стоимость часа включите расходы работодателя. НДС в примере не учтён.</p>
+        <p class="error" id="input-error" role="status" hidden></p>
+      </div>
+      <div class="panel">
+        <h3>Расчётный результат</h3>
+        <div class="metrics" aria-live="polite" aria-atomic="true">
+          <div class="metric"><span>Окупаемость с запуска</span><strong id="payback">—</strong></div>
+          <div class="metric"><span>Высвобождается в месяц</span><strong id="savedHours">—</strong></div>
+          <div class="metric"><span>Эффект после подписки в месяц</span><strong id="netMonth">—</strong></div>
+          <div class="metric"><span>Эффект за 12 мес. с учётом запуска</span><strong id="netYear">—</strong></div>
+        </div>
+        <div id="chart-block" hidden>
+          <p class="chart-title">Накопленный эффект, тыс. ₽</p>
+          <div class="chart" id="chart"></div>
+          <div class="breakdown small"><span>Стоимость высвобожденных часов <strong id="gross">—</strong> в мес.</span><span>Пилот и внедрение <strong id="investment">—</strong></span></div>
+        </div>
+        <details class="method small">
+          <summary>Как считается эффект</summary>
+          <ul>
+            <li>Высвобожденные часы = текущие часы × процент сокращения.</li>
+            <li>Месячный эффект = высвобожденные часы × стоимость часа − подписка и поддержка.</li>
+            <li>Эффект за 12 месяцев = 12 × месячный эффект − пилот − внедрение.</li>
+            <li>Окупаемость = (пилот + внедрение) ÷ месячный эффект. Срок пилота и внедрения в этот период не входит.</li>
+          </ul>
+          <p>Модель предполагает полный эффект с первого месяца работы. Высвобожденные часы показывают, сколько рабочего времени команда сможет направить на другие задачи. Денежная экономия появится, если компания снизит расходы, например на сверхурочные или подрядчиков.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section class="pilot" id="pilot" aria-labelledby="pilot-title">
+    <h2 id="pilot-title">Пилот на одном подразделении</h2>
+    <p class="section-intro">За четыре недели проверим сбор бюджета, согласование и план‑факт на данных одного цикла. Для проверки подойдёт завершённый цикл.</p>
+    <div class="pilot-grid">
+      <article class="step"><p class="tag">Неделя 1</p><h3>Замеряем текущий процесс</h3><p>Фиксируем время на сбор, проверку и сводку. Выбираем две бюджетные формы и согласуем правила сверки.</p></article>
+      <article class="step"><p class="tag">Недели 2–3</p><h3>Настраиваем и прогоняем цикл</h3><p>Загружаем данные, настраиваем маршрут согласования и собираем один план‑фактный отчёт.</p></article>
+      <article class="step"><p class="tag">Неделя 4</p><h3>Проверяем результат</h3><p>Сравниваем трудозатраты и цифры отчёта с исходными данными. Уточняем экономику внедрения.</p></article>
+    </div>
+    <div class="pilot-terms">
+      <p><strong>Критерии успеха.</strong> На сопоставимом объёме данных сократить время сбора, проверки и сводки минимум на 30%, сверить отчёт с учётом и объяснить все расхождения.</p>
+      <p><strong>Что нужно от заказчика.</strong> Назначить владельца процесса, выбрать подразделение и предоставить формы бюджета и выгрузку по одному циклу.</p>
+      <p><strong>Решение по итогам.</strong> Финансовый директор получает фактический замер, список ограничений и уточнённый расчёт. Полное внедрение согласуется отдельно.</p>
+    </div>
+    <div class="decision" id="decision">
+      <label for="approval">Проект решения о запуске пилота</label>
+      <textarea id="approval" readonly></textarea>
+      <div class="actions"><button class="btn" id="copy" type="button">Скопировать текст</button><span class="small" role="status" id="copy-status"></span></div>
+    </div>
+  </section>
+</main>
+<footer class="wrap small footer">Коммерческое предложение · Условия и стоимость уточняются перед запуском пилота.</footer>
+<script>
+  const fields = [...document.querySelectorAll('#inputs input')];
+  const scenarioButtons = [...document.querySelectorAll('[data-scenario]')];
+  const scenarios = {
+    careful: [420, 30, 1800, 85000, 250000, 1400000],
+    base: [420, 45, 1800, 85000, 250000, 1400000],
+    high: [420, 60, 1800, 85000, 250000, 1400000]
+  };
+  const months = [0, 3, 6, 9, 12];
+  const number = new Intl.NumberFormat('ru-RU', { maximumFractionDigits: 1 });
+  const money = new Intl.NumberFormat('ru-RU', { style: 'currency', currency: 'RUB', maximumFractionDigits: 2, minimumFractionDigits: 0 });
+  const byId = id => document.getElementById(id);
+
+  function calculate(hours, reduction, rate, subscription, pilotCost, deployment) {
+    const savedHours = hours * reduction / 100;
+    const gross = savedHours * rate;
+    const investment = pilotCost + deployment;
+    const netMonth = gross - subscription;
+    return {
+      savedHours, gross, investment, netMonth,
+      netYear: netMonth * 12 - investment,
+      payback: netMonth > 0 ? investment / netMonth : null
+    };
+  }
+
+  function renderChart(netMonth, investment) {
+    const values = months.map(month => netMonth * month - investment);
+    const min = Math.min(0, ...values);
+    const max = Math.max(0, ...values);
+    const range = max - min || 1;
+    const zero = max / range * 100;
+    const columns = months.map((month, index) => {
+      const value = values[index];
+      const column = document.createElement('div');
+      column.className = 'chart-item';
+      const plot = document.createElement('div');
+      plot.className = 'plot';
+      plot.setAttribute('aria-hidden', 'true');
+      plot.style.setProperty('--zero', `${zero}%`);
+      const bar = document.createElement('div');
+      bar.className = value < 0 ? 'bar negative' : 'bar';
+      bar.style.setProperty('--height', `${Math.abs(value) / range * 100}%`);
+      bar.style.setProperty('--top', `${(max - Math.max(0, value)) / range * 100}%`);
+      plot.append(bar);
+      const label = document.createElement('span');
+      label.className = 'chart-label';
+      label.textContent = month ? `${month} мес.` : 'Запуск';
+      const amount = document.createElement('span');
+      amount.className = 'amount';
+      amount.textContent = number.format(value / 1000);
+      column.append(plot, label, amount);
+      return column;
+    });
+    byId('chart').replaceChildren(...columns);
+  }
+
+  function setScenario(active) {
+    scenarioButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.scenario === active)));
+  }
+
+  function render() {
+    const invalid = fields.filter(field => {
+      const valid = field.validity.valid && Number.isFinite(field.valueAsNumber);
+      field.setAttribute('aria-invalid', String(!valid));
+      return !valid;
+    });
+    const error = byId('input-error');
+    error.hidden = invalid.length === 0;
+    error.textContent = invalid.length ? `Проверьте поля: ${invalid.map(field => field.labels[0].textContent.trim()).join('; ')}. Введите число в допустимом диапазоне.` : '';
+    const pilotCost = byId('pilotCost');
+    const budget = pilotCost.getAttribute('aria-invalid') === 'false' ? `Ориентир по бюджету пилота — ${money.format(pilotCost.valueAsNumber)}.` : 'Бюджет пилота уточняется.';
+    byId('approval').value = `Согласовать четырёхнедельный пилот автоматизации бюджетирования в одном подразделении. ${budget} Назначить владельца процесса и согласовать состав данных. По итогам проверить сокращение трудозатрат минимум на 30%, сверить план‑фактный отчёт и отдельно принять решение о внедрении.`;
+    byId('copy-status').textContent = '';
+    byId('chart-block').hidden = invalid.length > 0;
+    if (invalid.length) {
+      ['payback', 'savedHours', 'netMonth', 'netYear'].forEach(id => { byId(id).textContent = '—'; });
+      return;
+    }
+    const result = calculate(...fields.map(field => field.valueAsNumber));
+    byId('payback').textContent = result.payback === null ? 'Не окупается' : result.payback > 0 && result.payback < 0.1 ? 'Менее 0,1 мес.' : `${number.format(result.payback)} мес.`;
+    byId('savedHours').textContent = `${number.format(result.savedHours)} ч`;
+    ['netMonth', 'netYear', 'gross', 'investment'].forEach(id => { byId(id).textContent = money.format(result[id]); });
+    renderChart(result.netMonth, result.investment);
+  }
+
+  scenarioButtons.forEach(button => button.addEventListener('click', () => {
+    const active = button.dataset.scenario;
+    fields.forEach((field, index) => { field.value = scenarios[active][index]; });
+    setScenario(active);
+    render();
+  }));
+  byId('inputs').addEventListener('input', () => {
+    setScenario(null);
+    render();
+  });
+  byId('copy').addEventListener('click', async () => {
+    const approval = byId('approval');
+    const status = byId('copy-status');
+    try {
+      await navigator.clipboard.writeText(approval.value);
+      status.textContent = 'Текст скопирован.';
+    } catch {
+      approval.focus();
+      approval.select();
+      status.textContent = 'Текст выделен. Нажмите Ctrl+C или ⌘C.';
+    }
+  });
+  render();
+</script>
+</body>
+</html>
